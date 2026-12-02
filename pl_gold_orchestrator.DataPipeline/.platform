@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "pl_gold_orchestrator",
+    "description": "Fuel Gold orchestrator (metadata-driven waves)."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e713c842-f0a0-8a10-4c95-4f713bf530d5"
+  }
+}

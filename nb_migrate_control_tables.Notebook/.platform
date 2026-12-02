@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "nb_migrate_control_tables",
+    "description": "TEMPLATE: copies the existing lakehouse control table rows into sqldb_control ctl.ingest_mapping."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d1f7d71f-8d0d-9e1b-4d10-7620109eb898"
+  }
+}

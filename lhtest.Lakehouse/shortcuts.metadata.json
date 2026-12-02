@@ -1,0 +1,74 @@
+[
+  {
+    "name": "vehicle",
+    "path": "/Tables/dbo",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/vehicle",
+        "itemId": "da6be270-0e72-456f-8a76-dadfab61e336",
+        "workspaceId": "c7900e1b-1dc2-4b12-984c-a0032abf06f3"
+      }
+    }
+  },
+  {
+    "name": "odometer_reading",
+    "path": "/Tables/dbo",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/odometer_reading",
+        "itemId": "da6be270-0e72-456f-8a76-dadfab61e336",
+        "workspaceId": "c7900e1b-1dc2-4b12-984c-a0032abf06f3"
+      }
+    }
+  },
+  {
+    "name": "merchant",
+    "path": "/Tables/dbo",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/merchant",
+        "itemId": "da6be270-0e72-456f-8a76-dadfab61e336",
+        "workspaceId": "c7900e1b-1dc2-4b12-984c-a0032abf06f3"
+      }
+    }
+  },
+  {
+    "name": "fuel_transaction",
+    "path": "/Tables/dbo",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/fuel_transaction",
+        "itemId": "da6be270-0e72-456f-8a76-dadfab61e336",
+        "workspaceId": "c7900e1b-1dc2-4b12-984c-a0032abf06f3"
+      }
+    }
+  },
+  {
+    "name": "driver",
+    "path": "/Tables/dbo",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/driver",
+        "itemId": "da6be270-0e72-456f-8a76-dadfab61e336",
+        "workspaceId": "c7900e1b-1dc2-4b12-984c-a0032abf06f3"
+      }
+    }
+  },
+  {
+    "name": "client",
+    "path": "/Tables/dbo",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/client",
+        "itemId": "da6be270-0e72-456f-8a76-dadfab61e336",
+        "workspaceId": "c7900e1b-1dc2-4b12-984c-a0032abf06f3"
+      }
+    }
+  }
+]
